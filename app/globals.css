@@ -1,26 +1,48 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: #0D0F12;
+  --color-panel: #151A20;
+  --color-border: #2A3038;
+  --color-text: #E2E8F0;
+  --color-muted: #64748B;
+  --color-amber: #F59E0B;
+  --color-amber-dim: #92400E;
+  --color-cyan: #06B6D4;
+  --color-cyan-dim: #164E63;
+  --color-green: #10B981;
+  --color-green-dim: #064E3B;
+  --color-red: #EF4444;
+  --color-yellow: #EAB308;
+
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background-color: #0D0F12;
+  color: #E2E8F0;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0D0F12;
+  color: #E2E8F0;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #151A20;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A3038;
+  border-radius: 3px;
 }
